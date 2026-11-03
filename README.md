@@ -104,7 +104,7 @@ I enjoy building reliable services, designing clean system architectures, and tu
 
 <h2 id="streak">🔥 Streak</h2>
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=zurtnn-sudo)
+![GitHub Streak](https://streak-stats.demolab.com/?user=gold-7777)
 
 <h2 id="visiotrs">👀 Profile Views</h2>
 
